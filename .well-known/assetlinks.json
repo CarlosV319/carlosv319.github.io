@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cavaldev.misgastos",
+      "sha256_cert_fingerprints": [
+        "76:52:CA:02:FF:31:43:3E:41:48:D0:92:18:86:DA:68:21:8D:59:D8:46:6A:32:69:7C:EF:3B:64:8F:43:62:F5",
+        "C8:4C:8A:1A:A6:BB:5B:9A:30:D2:59:36:78:B5:DC:46:5A:93:24:B3:63:87:CD:B6:A9:3C:03:09:AF:02:42:25",
+        "A7:7A:5A:61:6C:59:50:82:89:C4:8D:7F:69:A6:AD:D8:63:01:82:73:D8:16:43:B8:B2:A4:0C:4D:F2:E7:EC:4E"
+      ]
+    }
+  }
+]
